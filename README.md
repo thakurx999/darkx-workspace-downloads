@@ -22,7 +22,7 @@ It brings AI-assisted coding and development tools together in a modern desktop 
 
 Our mission is to build powerful software, developer tools, and digital products under the DARKXNET brand.
 
-This repository is the official public distribution repository for DARKX WORKSPACE installers.
+This repository is the official public distribution repository for DARKX WORKSPACE and DARKX CODING AI AGENT installers.
 
 **Important:** This repository contains public release installers and download information only. It does not contain the application's source code.
 
@@ -47,6 +47,13 @@ This repository is the official public distribution repository for DARKX WORKSPA
 - [All Release Versions](https://github.com/thakurx999/darkx-workspace-downloads/releases)
 
 Always download installers from official DARKXNET distribution channels.
+
+## DARKX CODING AI AGENT 2.4.2
+
+- [Download the Windows x64 installer](https://github.com/thakurx999/darkx-workspace-downloads/releases/download/v2.4.2-coding-agent-20261203/DARKX-CODING-AI-AGENT-Setup.exe)
+- [Verify its SHA256 checksum](https://github.com/thakurx999/darkx-workspace-downloads/releases/download/v2.4.2-coding-agent-20261203/DARKX-CODING-AI-AGENT-Setup.exe.sha256): `5DAC0107C84CEB66DDA78B6226D4649BE3A79F00C0B060B2710F96DAEE229A6C`
+- Bundled CLI version: 2.4.2
+- [Release notes](https://github.com/thakurx999/darkx-workspace-downloads/releases/tag/v2.4.2-coding-agent-20261203)
 
 ## ✨ Product Features
 
@@ -204,7 +211,7 @@ For product information, technical support, and collaboration:
 
 ## 📜 Repository Purpose
 
-This repository is maintained for official DARKX WORKSPACE public installer distribution.
+This repository is maintained for official DARKX WORKSPACE and DARKX CODING AI AGENT public installer distribution.
 
 Application source code, private backend implementation, credentials, and internal development files are not part of this repository.
 
