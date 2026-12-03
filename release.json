@@ -1,0 +1,12 @@
+{
+  "version": "2.4.2",
+  "tag": "v2.4.2-coding-agent-20261203",
+  "releasedAt": "2026-12-03T13:04:41Z",
+  "assets": {
+    "windows": {
+      "size": 273172990,
+      "sha256": "5DAC0107C84CEB66DDA78B6226D4649BE3A79F00C0B060B2710F96DAEE229A6C",
+      "downloadUrl": "https://github.com/thakurx999/darkx-workspace-downloads/releases/download/v2.4.2-coding-agent-20261203/DARKX-CODING-AI-AGENT-Setup.exe"
+    }
+  }
+}

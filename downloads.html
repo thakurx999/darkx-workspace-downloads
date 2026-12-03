@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#070b16" />
+    <meta name="description" content="Download DARKX WORKSPACE for Windows and Linux." />
+    <title>Download DARKX WORKSPACE</title>
+    <style>
+      :root { color-scheme: dark; font-family: Inter, "Segoe UI", system-ui, sans-serif; background: #070b16; color: #e6f4ff; }
+      * { box-sizing: border-box; }
+      body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 12% 0%, rgb(101 53 176 / .16), transparent 34%), radial-gradient(ellipse at 85% 4%, rgb(0 195 255 / .15), transparent 34%), linear-gradient(160deg, #080d1a 0%, #070b16 56%, #050812 100%); }
+      a { color: inherit; }
+      .page { width: min(1050px, calc(100% - 36px)); margin: 0 auto; padding: 48px 0 64px; }
+      header { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+      .brand { display: flex; align-items: center; gap: 13px; text-decoration: none; }
+      .mark { width: 42px; height: 42px; display: grid; place-items: center; border: 1px solid rgb(86 223 255 / .4); border-radius: 13px; color: #56dfff; font-weight: 850; background: linear-gradient(145deg, rgb(86 223 255 / .12), rgb(154 104 255 / .12)); box-shadow: 0 0 30px rgb(0 195 255 / .12), 0 0 42px rgb(154 104 255 / .08); }
+      .brand-name { font-weight: 800; letter-spacing: .06em; }
+      .sign-in { color: #a9bfd6; font-size: 13px; text-decoration: none; }
+      .sign-in:hover { color: #56dfff; }
+      .hero { max-width: 720px; margin: 72px auto 38px; text-align: center; animation: rise-in .7s ease both; }
+      .eyebrow { color: #8bdfff; font-size: 11px; font-weight: 800; letter-spacing: .2em; text-shadow: 0 0 24px rgb(86 223 255 / .38); }
+      h1 { margin: 16px 0 12px; font-size: clamp(36px, 7vw, 58px); letter-spacing: -.045em; }
+      .lead { max-width: 580px; margin: 0 auto; color: #9ab0c9; font-size: 17px; line-height: 1.65; }
+      .version { min-height: 20px; margin-top: 20px; color: #6f879f; font-size: 12px; }
+      .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+      .card { position: relative; display: flex; min-height: 250px; flex-direction: column; overflow: hidden; border: 1px solid rgb(111 176 211 / .18); border-radius: 18px; padding: 24px; background: linear-gradient(160deg, rgb(15 29 47 / .88), rgb(8 14 27 / .94)); box-shadow: 0 22px 65px rgb(0 0 0 / .2), inset 0 1px rgb(255 255 255 / .025); backdrop-filter: blur(18px); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; animation: rise-in .7s ease both; }
+      .card:nth-child(2) { animation-delay: .08s; }
+      .card:nth-child(3) { animation-delay: .16s; }
+      .card::before { position: absolute; top: -90px; right: -80px; width: 190px; height: 190px; border-radius: 50%; background: rgb(133 80 255 / .08); filter: blur(45px); content: ""; pointer-events: none; }
+      .card:hover { transform: translateY(-4px); border-color: rgb(86 223 255 / .42); box-shadow: 0 28px 75px rgb(0 0 0 / .32), 0 0 32px rgb(119 81 255 / .08); }
+      .card-icon { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid rgb(86 223 255 / .2); border-radius: 11px; color: #8ce9ff; background: linear-gradient(145deg, rgb(0 200 245 / .11), rgb(127 79 255 / .1)); font-weight: 800; }
+      h2 { margin: 20px 0 5px; font-size: 19px; }
+      .detail { margin: 0; color: #8299b2; font-size: 12px; }
+      .file { margin-top: 14px; color: #a9bfd6; font-size: 12px; overflow-wrap: anywhere; }
+      .button { display: flex; min-height: 44px; align-items: center; justify-content: center; margin-top: auto; border: 0; border-radius: 9px; padding: 0 16px; color: #06101a; background: #56dfff; font: inherit; font-size: 13px; font-weight: 800; text-decoration: none; cursor: pointer; transition: background .2s ease, opacity .2s ease; }
+      .button:hover { background: #8beaff; }
+      .button:disabled, .button[aria-disabled="true"] { cursor: not-allowed; opacity: .42; }
+      .secondary { min-height: 36px; margin-top: 10px; border: 1px solid rgb(111 176 211 / .22); color: #b7c9dc; background: #0a1422; font-size: 12px; }
+      .meta { margin: 12px 0 0; color: #6f879f; font-size: 10px; line-height: 1.6; overflow-wrap: anywhere; text-align: center; }
+      .requirements { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 24px; border: 1px solid rgb(111 176 211 / .13); border-radius: 16px; padding: 22px; background: rgb(10 20 34 / .62); }
+      .requirements h2 { margin: 0 0 8px; font-size: 14px; }
+      .requirements p { margin: 0; color: #8299b2; font-size: 12px; line-height: 1.7; }
+      .status { min-height: 24px; margin: 18px 0 0; color: #9ab0c9; font-size: 13px; text-align: center; }
+      .status.error { color: #ff9e9e; }
+      .button.is-loading::before { width: 12px; height: 12px; margin-right: 9px; border: 2px solid rgb(6 16 26 / .25); border-top-color: #06101a; border-radius: 50%; content: ""; animation: spin .7s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes rise-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+      .footer { margin-top: 44px; color: #607995; font-size: 11px; text-align: center; }
+      [hidden] { display: none !important; }
+      @media (max-width: 760px) { .cards { grid-template-columns: 1fr; } .card { min-height: 220px; } .hero { margin-top: 54px; } }
+      @media (max-width: 480px) { .page { padding-top: 28px; } .requirements { grid-template-columns: 1fr; } .brand-name { font-size: 13px; } }
+      @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header>
+        <a class="brand" href="./downloads.html">
+          <span class="mark" aria-hidden="true">DX</span>
+          <span class="brand-name">DARKX WORKSPACE</span>
+        </a>
+        <a class="sign-in" href="https://devagent.darkxnet.online/">Account sign in</a>
+      </header>
+      <section class="hero">
+        <div class="eyebrow">AI POWERED DEVELOPMENT WORKSPACE</div>
+        <h1>Build without limits.</h1>
+        <p class="lead">Download DARKX WORKSPACE for your operating system and get your projects, models, and development tools in one place.</p>
+        <p id="version" class="version" role="status">Checking the latest release…</p>
+      </section>
+      <section class="cards" aria-label="Desktop downloads">
+        <article class="card" data-asset="windows">
+          <div class="card-icon" aria-hidden="true">W</div>
+          <h2>Windows</h2>
+          <p class="detail">Windows 10 and Windows 11</p>
+          <p class="file">DARKX-CODING-AI-AGENT-Setup.exe</p>
+          <a class="button" aria-disabled="true">Download for Windows</a>
+          <p class="meta"></p>
+        </article>
+        <article class="card" data-asset="appimage">
+          <div class="card-icon" aria-hidden="true">L</div>
+          <h2>Linux AppImage</h2>
+          <p class="detail">Portable package · x86_64</p>
+          <p class="file">DARKX-WORKSPACE.AppImage</p>
+          <a class="button" aria-disabled="true">Download AppImage</a>
+          <p class="meta"></p>
+        </article>
+        <article class="card" data-asset="deb">
+          <div class="card-icon" aria-hidden="true">.deb</div>
+          <h2>Linux Debian</h2>
+          <p class="detail">Debian and Ubuntu · x86_64</p>
+          <p class="file">DARKX-WORKSPACE.deb</p>
+          <a class="button" aria-disabled="true">Download .deb</a>
+          <p class="meta"></p>
+        </article>
+      </section>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <section class="requirements">
+        <div><h2>System requirements</h2><p>Windows 10/11 or a 64-bit Linux distribution. Allow enough free storage for the application and its updates.</p></div>
+        <div><h2>Installation</h2><p>Windows: open the setup file and follow the installer. Linux: launch the AppImage, or install the .deb package using your distribution's package manager.</p></div>
+      </section>
+      <footer class="footer">DARKXNET · DARKX WORKSPACE</footer>
+    </main>
+    <script>
+      const os = /Windows/i.test(navigator.userAgent) ? "windows" : /Linux/i.test(navigator.userAgent) ? "appimage" : undefined
+      const labels = { windows: "Windows", appimage: "Linux AppImage", deb: "Linux Debian package" }
+      const fileNames = { windows: "DARKX-CODING-AI-AGENT-Setup.exe", appimage: "DARKX-WORKSPACE.AppImage", deb: "DARKX-WORKSPACE.deb" }
+      const releaseAssetPath = "/thakurx999/darkx-workspace-downloads/releases/download/"
+      const status = document.querySelector("#status")
+
+      function disableDownloads() {
+        for (const button of document.querySelectorAll(".button")) {
+          button.setAttribute("aria-disabled", "true")
+          button.removeAttribute("href")
+        }
+      }
+
+      function setStatus(message, error = false) {
+        status.textContent = message
+        status.className = error ? "status error" : "status"
+      }
+
+      for (const button of document.querySelectorAll(".button")) {
+        button.addEventListener("click", () => {
+          if (button.getAttribute("aria-disabled") === "true") return
+          const assetID = button.closest("[data-asset]")?.dataset.asset
+          const fileName = fileNames[assetID]
+          if (!fileName || button.getAttribute("aria-disabled") === "true") return
+          button.classList.add("is-loading")
+          button.setAttribute("aria-busy", "true")
+          setStatus(`Starting ${fileName} download. Check your browser's downloads panel for progress.`)
+          window.setTimeout(() => {
+            button.classList.remove("is-loading")
+            button.removeAttribute("aria-busy")
+          }, 1800)
+        })
+      }
+
+      async function loadRelease() {
+        const response = await fetch("./release.json", { headers: { Accept: "application/json" } })
+        const release = await response.json().catch(() => undefined)
+        if (!response.ok) throw new Error(release?.message || "The latest release could not be loaded. Please try again later.")
+        if (!release?.version || !release?.releasedAt) throw new Error("The release metadata is incomplete.")
+
+        document.querySelector("#version").textContent = `Latest release ${release.version} · ${new Date(release.releasedAt).toLocaleDateString()}`
+        const listed = Array.isArray(release.assets)
+          ? release.assets
+          : Object.entries(release.assets || {}).map(([id, asset]) => ({ id, ...asset }))
+        const assets = new Map(
+          listed
+            .filter((asset) =>
+              fileNames[asset?.id] &&
+              Number.isSafeInteger(asset.size) &&
+              asset.size > 0 &&
+              typeof asset.sha256 === "string" &&
+              /^[a-f0-9]{64}$/i.test(asset.sha256),
+            )
+            .map((asset) => [asset.id, { ...asset, fileName: fileNames[asset.id] }]),
+        )
+
+        if (assets.size === 0) throw new Error("No installers are available in this release.")
+
+        for (const card of document.querySelectorAll("[data-asset]")) {
+          const item = assets.get(card.dataset.asset)
+          const button = card.querySelector(".button")
+          const downloadURL =
+            typeof item?.downloadUrl === "string" && URL.canParse(item.downloadUrl) ? new URL(item.downloadUrl) : undefined
+          if (!item) {
+            button.setAttribute("aria-disabled", "true")
+            button.removeAttribute("href")
+            card.querySelector(".meta").textContent = "Not in this release"
+            continue
+          }
+          if (
+            !downloadURL ||
+            downloadURL.protocol !== "https:" ||
+            downloadURL.hostname !== "github.com" ||
+            downloadURL.username ||
+            downloadURL.password ||
+            downloadURL.search ||
+            downloadURL.hash ||
+            !downloadURL.pathname.startsWith(releaseAssetPath) ||
+            !downloadURL.pathname.endsWith(`/${item.fileName}`)
+          ) {
+            button.setAttribute("aria-disabled", "true")
+            button.removeAttribute("href")
+            card.querySelector(".meta").textContent = "Download link unavailable"
+            continue
+          }
+          button.href = downloadURL.toString()
+          button.removeAttribute("aria-disabled")
+          card.querySelector(".meta").textContent =
+            `${(item.size / 1024 / 1024).toFixed(1)} MiB (${new Intl.NumberFormat().format(item.size)} bytes) · SHA-256: ${item.sha256}`
+        }
+
+        if (os) {
+          const recommended = document.querySelector(`[data-asset="${os}"] .button`)
+          if (recommended) recommended.textContent = `Download for ${labels[os]}`
+        }
+      }
+
+      loadRelease().catch((error) => {
+        disableDownloads()
+        if (location.protocol === "file:") {
+          document.querySelector("#version").textContent = "Open this page from the DARKX WORKSPACE website"
+          setStatus("A local file preview cannot reach the download backend.", true)
+          return
+        }
+        document.querySelector("#version").textContent = "Latest release details are temporarily unavailable"
+        setStatus(error instanceof Error ? error.message : "Downloads are temporarily unavailable.", true)
+      })
+    </script>
+  </body>
+</html>
